@@ -28,7 +28,7 @@ Right before shutting down, KTimer **captures the screen and shows it to you the
 - **Flip clock** — The remaining time is shown as large hours : minutes : seconds cards you can read at a glance.
 - **Set the time with buttons** — `−5` `−1` `+1` `+5` add and subtract; `5` `10` `30` set the value directly.
 - **Nothing to configure** — No settings window, no administrator rights; a single executable.
-- **9 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French · Spanish · Arabic. Follows the Windows display language.
+- **9 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French · Spanish · Arabic. Follows the Windows regional format.
 
 ## Download / Installation
 
@@ -107,7 +107,7 @@ There is no settings window and nothing is saved. Every launch starts like this:
 | Time | 5 minutes |
 | Action | Shut down |
 | Appearance | Dark theme |
-| Language | Windows display language (English if it isn't supported) |
+| Language | Windows regional format (English if it isn't supported) |
 
 ## Requirements
 

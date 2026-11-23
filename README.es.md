@@ -28,7 +28,7 @@ Justo antes de apagar, KTimer **captura la pantalla y se la muestra la próxima 
 - **Reloj de tarjetas** — El tiempo restante aparece en grandes tarjetas de horas : minutos : segundos que se leen de un vistazo.
 - **Tiempo con botones** — `−5` `−1` `+1` `+5` suman y restan; `5` `10` `30` fijan el valor directamente.
 - **Nada que configurar** — Sin ventana de ajustes ni permisos de administrador; un único ejecutable.
-- **9 idiomas** — Coreano · inglés · japonés · chino · ruso · italiano · francés · español · árabe. Sigue el idioma de Windows.
+- **9 idiomas** — Coreano · inglés · japonés · chino · ruso · italiano · francés · español · árabe. Sigue el formato regional de Windows.
 
 ## Descarga / Instalación
 
@@ -107,7 +107,7 @@ No hay ventana de ajustes y no se guarda nada. Cada inicio empieza así:
 | Tiempo | 5 minutos |
 | Acción | Apagar |
 | Aspecto | Tema oscuro |
-| Idioma | Idioma de Windows (inglés si no es compatible) |
+| Idioma | Formato regional de Windows (inglés si no es compatible) |
 
 ## Requisitos
 

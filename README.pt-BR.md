@@ -30,7 +30,7 @@ Logo antes de desligar, o KTimer **captura a tela e a mostra na próxima vez que
 - **Relógio de cartões** — O tempo restante aparece em grandes cartões de horas : minutos : segundos, legíveis de relance.
 - **Tempo só com botões** — `−5` `−1` `+1` `+5` somam e subtraem; `5` `10` `30` definem o valor diretamente.
 - **Nada para configurar** — Sem janela de configurações nem permissão de administrador; um único executável.
-- **9 idiomas** — Coreano · inglês · japonês · chinês · russo · italiano · francês · espanhol · árabe. Segue o idioma de exibição do Windows.
+- **9 idiomas** — Coreano · inglês · japonês · chinês · russo · italiano · francês · espanhol · árabe. Segue o formato regional do Windows.
 
 ## Download / Instalação
 
@@ -109,7 +109,7 @@ Não há janela de configurações e nada é salvo. Cada inicialização começa
 | Tempo | 5 minutos |
 | Ação | Desligar |
 | Aparência | Tema escuro |
-| Idioma | Idioma de exibição do Windows (inglês se não for suportado) |
+| Idioma | Formato regional do Windows (inglês se não for suportado) |
 
 ## Requisitos
 

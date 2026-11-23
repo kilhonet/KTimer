@@ -28,7 +28,7 @@ Juste avant l'arrêt, KTimer **capture l'écran et vous le montre au prochain d�
 - **Horloge à volets** — Le temps restant s'affiche en grandes cartes heures : minutes : secondes, lisibles d'un coup d'œil.
 - **Réglage par boutons** — `−5` `−1` `+1` `+5` ajoutent et retirent ; `5` `10` `30` fixent directement la valeur.
 - **Rien à configurer** — Pas de fenêtre de réglages, pas de droits d'administrateur ; un seul exécutable.
-- **9 langues** — Coréen · anglais · japonais · chinois · russe · italien · français · espagnol · arabe. Suit la langue d'affichage de Windows.
+- **9 langues** — Coréen · anglais · japonais · chinois · russe · italien · français · espagnol · arabe. Suit le format régional de Windows.
 
 ## Téléchargement / Installation
 
@@ -107,7 +107,7 @@ Pas de fenêtre de réglages et rien n'est enregistré. Chaque lancement commenc
 | Durée | 5 minutes |
 | Action | Éteindre |
 | Apparence | Thème sombre |
-| Langue | Langue d'affichage de Windows (anglais si elle n'est pas prise en charge) |
+| Langue | Format régional de Windows (anglais si la langue n'est pas prise en charge) |
 
 ## Configuration requise
 
