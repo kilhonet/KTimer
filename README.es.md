@@ -27,7 +27,7 @@ Justo antes de apagar, KTimer **captura la pantalla y se la muestra la próxima 
 - **Ver la última pantalla** — La pantalla justo antes del apagado se guarda y se muestra en el navegador al siguiente inicio.
 - **Reloj de tarjetas** — El tiempo restante aparece en grandes tarjetas de horas : minutos : segundos que se leen de un vistazo.
 - **Tiempo con botones** — `−5` `−1` `+1` `+5` suman y restan; `5` `10` `30` fijan el valor directamente.
-- **Nada que configurar** — Sin ventana de ajustes ni permisos de administrador; un único ejecutable.
+- **Nada que configurar** — Sin ventana de ajustes y sin necesidad de permisos de administrador. La versión portátil solo hay que descomprimirla.
 - **9 idiomas** — Coreano · inglés · japonés · chino · ruso · italiano · francés · español · árabe. Sigue el formato regional de Windows.
 
 ## Descarga / Instalación
@@ -45,7 +45,7 @@ Con el instalador, KTimer se abre en cuanto termina la instalación y se añade 
 
 1. Inicie KTimer. La ventana se abre en el centro de la pantalla con el reloj preparado en **00 : 05 : 00** (5 minutos).
 2. Ajuste el tiempo con los botones. Por ejemplo: `30` → 30 minutos; `30` y luego `+5` seis veces → 1 hora.
-3. Mire el icono de encendido para ver qué ocurrirá. El **símbolo de encendido** significa apagar; púlselo una vez para cambiar a la **luna** y suspender.
+3. Elija qué hacer con los dos segmentos que hay delante de **Ejecutar**: el **símbolo de encendido** apaga y la **luna** suspende el PC. El segmento elegido se ilumina con el color de acento.
 4. Pulse **Ejecutar**. El reloj baja segundo a segundo y los puntos entre los dígitos parpadean para indicar que está contando.
 5. Al llegar a cero, el botón cambia a **Apagando…** (o **Hibernando…** / **Suspendiendo…**) y el PC se apaga o se duerme. KTimer se cierra con él.
 
@@ -56,10 +56,10 @@ Con el instalador, KTimer se abre en cuanto termina la instalación y se añade 
 | Reloj de tarjetas | Tiempo restante (horas : minutos : segundos). Los puntos parpadean mientras cuenta |
 | `−5` `−1` `+1` `+5` | Restan o suman esos minutos |
 | `5` `10` `30` | Fijan el tiempo directamente en esos minutos |
-| Icono de encendido | Cada clic alterna **Apagar** (símbolo de encendido) ↔ **Suspensión** (luna). Pase el ratón por encima para ver su nombre |
+| Segmentos de encendido · luna | Elija **Apagar** (símbolo de encendido) o **Suspender** (luna). El elegido se ilumina con el color de acento; pase el ratón por encima para ver su nombre |
 | **Ejecutar** / **Detener** | Iniciar / detener la cuenta atrás |
 
-- Mientras cuenta, los botones de tiempo y el icono de encendido se ocultan y solo queda **Detener**, así el tiempo no cambia por accidente.
+- Mientras cuenta, los botones de tiempo y los segmentos de encendido se ocultan y solo queda **Detener**, así el tiempo no cambia por accidente.
 - El intervalo es de **1 minuto a 7 horas**. Si intenta bajar o subir más, se queda en el límite.
 
 ### Qué hacer cuando…
@@ -79,10 +79,10 @@ Cuando KTimer apaga el PC, guarda la pantalla del **monitor donde estaba el rat�
 Cuando llega la hora, otros programas no pueden retener el apagado: el PC se apaga con seguridad. Nunca se queda toda la noche encendido en un aviso de "¿Guardar cambios?", pero **lo que no esté guardado no se conserva**, así que guarde antes de pulsar Ejecutar.
 
 **Poner el PC a dormir en lugar de apagarlo**
-Antes de pulsar Ejecutar, pulse el icono de encendido para cambiarlo a la **luna**. Pase el ratón por encima para ver qué hará realmente este PC.
+Antes de pulsar Ejecutar, elija el segmento de la **luna**. Pase el ratón por encima para ver qué hará realmente este PC.
 - **Hibernación** — Guarda las ventanas abiertas y el trabajo y luego apaga. Al volver a encenderlo, todo queda como estaba.
 - **Suspensión** — Espera consumiendo muy poca energía. Se despierta rápidamente.
-Los PC que admiten hibernación hibernan; los demás se suspenden. KTimer vuelve a comprobarlo justo antes de actuar, así que si cambia la configuración de energía mientras espera, la sigue.
+Los PC que admiten hibernación hibernan; los demás se suspenden.
 
 **Cancelar o cambiar la programación**
 Pulse **Detener** para pausar la cuenta atrás y recuperar los botones de tiempo. Ajuste el tiempo y pulse **Ejecutar** para volver a contar desde ese tiempo. Para cancelar del todo, basta con cerrar la ventana: al cerrarla se cancela la programación.
@@ -113,7 +113,7 @@ No hay ventana de ajustes y no se guarda nada. Cada inicio empieza así:
 
 - Windows 10 · Windows 11 (64 bits)
 - No requiere permisos de administrador ni runtime adicional para ejecutar el programa.
-- La vista de la última pantalla se abre en el navegador predeterminado. La conexión a Internet solo se usa para esa vista y para los avisos de nueva versión.
+- La vista de la última pantalla se abre en el navegador predeterminado.
 
 ## Actualizaciones
 

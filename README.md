@@ -27,7 +27,7 @@ Right before shutting down, KTimer **captures the screen and shows it to you the
 - **See the last screen** — The screen right before shutdown is saved and shown in your browser at the next startup.
 - **Flip clock** — The remaining time is shown as large hours : minutes : seconds cards you can read at a glance.
 - **Set the time with buttons** — `−5` `−1` `+1` `+5` add and subtract; `5` `10` `30` set the value directly.
-- **Nothing to configure** — No settings window, no administrator rights; a single executable.
+- **Nothing to configure** — No settings window and no administrator rights needed. The portable version just needs unzipping.
 - **9 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French · Spanish · Arabic. Follows the Windows regional format.
 
 ## Download / Installation
@@ -45,7 +45,7 @@ With the installer, KTimer opens as soon as installation finishes and is added t
 
 1. Start KTimer. The window opens in the middle of the screen with the clock ready at **00 : 05 : 00** (5 minutes).
 2. Set the time with the time buttons. For example: `30` → 30 minutes; `30` then `+5` six times → 1 hour.
-3. Check the power icon to see what will happen. The **power symbol** means shut down; click it once to switch to the **moon** for sleep.
+3. Choose what to do with the two segments in front of **Run**: the **power symbol** shuts down, the **moon** puts the PC to sleep. The selected segment lights up in the accent color.
 4. Click **Run**. The clock counts down one second at a time, and the dots between the digits blink to show it's counting.
 5. At zero, the button changes to **Shutting down…** (or **Hibernating…** / **Sleeping…**) and the PC shuts down or goes to sleep. KTimer closes along with it.
 
@@ -56,10 +56,10 @@ With the installer, KTimer opens as soon as installation finishes and is added t
 | Flip clock | Time remaining (hours : minutes : seconds). The dots blink while counting |
 | `−5` `−1` `+1` `+5` | Subtract or add that many minutes |
 | `5` `10` `30` | Set the time to that many minutes directly |
-| Power icon | Each click toggles **Shut down** (power symbol) ↔ **Sleep** (moon). Hover to see its name |
+| Power · moon segments | Choose **Shut down** (power symbol) or **Sleep** (moon). The selected one lights up in the accent color; hover to see its name |
 | **Run** / **Stop** | Start / stop the countdown |
 
-- While counting, the time buttons and the power icon hide and only **Stop** remains, so the time can't be changed by accident.
+- While counting, the time buttons and the power segments hide and only **Stop** remains, so the time can't be changed by accident.
 - The time range is **1 minute to 7 hours**. Going below or above simply stops at the limit.
 
 ### How to…
@@ -79,10 +79,10 @@ When KTimer shuts down the PC, it saves the screen of **the monitor the mouse wa
 When the time comes, other programs can't hold up the shutdown — the PC reliably turns off. It never gets stuck all night on a "Save changes?" prompt, but **unsaved work won't be kept**, so save before you click Run.
 
 **Put the PC to sleep instead of shutting it down**
-Before clicking Run, click the power icon to switch it to the **moon**. Hover over the icon to see what this PC will actually do.
-- **Hibernation** — Saves your open windows and work, then powers off. Turning it back on returns you to where you were.
+Before clicking Run, select the **moon** segment. Hover over it to see what this PC will actually do.
+- **Hibernate** — Saves your open windows and work, then powers off. Turning it back on returns you to where you were.
 - **Sleep** — Waits using very little power. Wakes up quickly.
-PCs that support hibernation use hibernation; others use sleep. KTimer checks again right before acting, so if you change power settings while it waits, it follows them.
+PCs that support hibernation use hibernation; others use sleep.
 
 **Cancel or change the schedule**
 Click **Stop** to pause the countdown and bring the time buttons back. Adjust the time and click **Run** to start counting again from that time. To cancel entirely, you can simply close the window — closing it cancels the schedule.
@@ -113,7 +113,7 @@ There is no settings window and nothing is saved. Every launch starts like this:
 
 - Windows 10 · Windows 11 (64-bit)
 - No administrator rights or extra runtime needed to run the program.
-- The last-screen view opens in your default browser. The internet connection is used only for that view and for new-version notices.
+- The last-screen view opens in your default browser.
 
 ## Updates
 

@@ -27,7 +27,7 @@ Juste avant l'arrêt, KTimer **capture l'écran et vous le montre au prochain d�
 - **Voir le dernier écran** — L'écran juste avant l'arrêt est enregistré et affiché dans le navigateur au démarrage suivant.
 - **Horloge à volets** — Le temps restant s'affiche en grandes cartes heures : minutes : secondes, lisibles d'un coup d'œil.
 - **Réglage par boutons** — `−5` `−1` `+1` `+5` ajoutent et retirent ; `5` `10` `30` fixent directement la valeur.
-- **Rien à configurer** — Pas de fenêtre de réglages, pas de droits d'administrateur ; un seul exécutable.
+- **Rien à configurer** — Pas de fenêtre de réglages ni de droits d'administrateur nécessaires. La version portable se décompresse simplement.
 - **9 langues** — Coréen · anglais · japonais · chinois · russe · italien · français · espagnol · arabe. Suit le format régional de Windows.
 
 ## Téléchargement / Installation
@@ -45,7 +45,7 @@ Avec l'installateur, KTimer s'ouvre dès la fin de l'installation et s'ajoute au
 
 1. Lancez KTimer. La fenêtre s'ouvre au centre de l'écran, l'horloge prête sur **00 : 05 : 00** (5 minutes).
 2. Réglez la durée avec les boutons. Par exemple : `30` → 30 minutes ; `30` puis `+5` six fois → 1 heure.
-3. Regardez l'icône d'alimentation pour savoir ce qui va se passer. Le **symbole marche/arrêt** signifie éteindre ; cliquez une fois pour passer à la **lune** et mettre en veille.
+3. Choisissez l'action dans les deux segments placés devant **Exécuter** : le **symbole marche/arrêt** éteint le PC, la **lune** le met en veille. Le segment choisi s'allume dans la couleur d'accentuation.
 4. Appuyez sur **Exécuter**. L'horloge diminue seconde par seconde, et les points entre les chiffres clignotent pour indiquer le décompte.
 5. À zéro, le bouton devient **Extinction…** (ou **Hibernation en cours…** / **Mise en veille…**) et le PC s'éteint ou s'endort. KTimer se ferme avec lui.
 
@@ -56,10 +56,10 @@ Avec l'installateur, KTimer s'ouvre dès la fin de l'installation et s'ajoute au
 | Horloge à volets | Temps restant (heures : minutes : secondes). Les points clignotent pendant le décompte |
 | `−5` `−1` `+1` `+5` | Retirent ou ajoutent autant de minutes |
 | `5` `10` `30` | Fixent directement la durée à ce nombre de minutes |
-| Icône d'alimentation | Chaque clic bascule **Éteindre** (symbole marche/arrêt) ↔ **Veille** (lune). Survolez‑la pour voir son nom |
+| Segments marche/arrêt · lune | Choisissez **Éteindre** (symbole marche/arrêt) ou **Veille** (lune). Le segment choisi s'allume dans la couleur d'accentuation ; survolez‑le pour voir son nom |
 | **Exécuter** / **Arrêter** | Démarrer / arrêter le décompte |
 
-- Pendant le décompte, les boutons de durée et l'icône d'alimentation se masquent et seul **Arrêter** reste : la durée ne peut pas être modifiée par erreur.
+- Pendant le décompte, les boutons de durée et les segments d'alimentation se masquent et seul **Arrêter** reste : la durée ne peut pas être modifiée par erreur.
 - La plage va de **1 minute à 7 heures**. Au‑delà, la valeur s'arrête à la limite.
 
 ### Que faire quand…
@@ -79,10 +79,10 @@ Quand KTimer éteint le PC, il enregistre l'écran du **moniteur où se trouvait
 À l'heure dite, les autres programmes ne peuvent pas retenir l'arrêt : le PC s'éteint à coup sûr. Il ne reste jamais allumé toute la nuit bloqué sur un « Enregistrer les modifications ? », mais **ce qui n'est pas enregistré n'est pas conservé** : enregistrez avant d'appuyer sur Exécuter.
 
 **Endormir le PC au lieu de l'éteindre**
-Avant d'appuyer sur Exécuter, cliquez sur l'icône d'alimentation pour passer à la **lune**. Survolez l'icône pour voir ce que ce PC fera réellement.
+Avant d'appuyer sur Exécuter, choisissez le segment **lune**. Survolez‑le pour voir ce que ce PC fera réellement.
 - **Hibernation** — Enregistre les fenêtres ouvertes et le travail, puis coupe l'alimentation. Au rallumage, tout revient comme avant.
 - **Veille** — Attend en consommant très peu d'énergie. Se réveille rapidement.
-Les PC qui prennent en charge l'hibernation hibernent ; les autres se mettent en veille. KTimer vérifie de nouveau juste avant d'agir : si vous modifiez les paramètres d'alimentation pendant l'attente, il les suit.
+Les PC qui prennent en charge l'hibernation hibernent ; les autres se mettent en veille.
 
 **Annuler ou modifier la programmation**
 Appuyez sur **Arrêter** pour suspendre le décompte et faire réapparaître les boutons de durée. Ajustez la durée puis appuyez sur **Exécuter** pour repartir de cette durée. Pour tout annuler, il suffit de fermer la fenêtre : la programmation est annulée avec elle.
@@ -113,7 +113,7 @@ Pas de fenêtre de réglages et rien n'est enregistré. Chaque lancement commenc
 
 - Windows 10 · Windows 11 (64 bits)
 - Aucun droit d'administrateur ni runtime supplémentaire pour exécuter le programme.
-- Le dernier écran s'ouvre dans le navigateur par défaut. La connexion Internet ne sert qu'à cet affichage et aux avis de nouvelle version.
+- Le dernier écran s'ouvre dans le navigateur par défaut.
 
 ## Mises à jour
 

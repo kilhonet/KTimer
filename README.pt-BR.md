@@ -29,7 +29,7 @@ Logo antes de desligar, o KTimer **captura a tela e a mostra na próxima vez que
 - **Ver a última tela** — A tela logo antes do desligamento é salva e mostrada no navegador na próxima inicialização.
 - **Relógio de cartões** — O tempo restante aparece em grandes cartões de horas : minutos : segundos, legíveis de relance.
 - **Tempo só com botões** — `−5` `−1` `+1` `+5` somam e subtraem; `5` `10` `30` definem o valor diretamente.
-- **Nada para configurar** — Sem janela de configurações nem permissão de administrador; um único executável.
+- **Nada para configurar** — Sem janela de configurações e sem precisar de permissão de administrador. A versão portátil só precisa ser descompactada.
 - **9 idiomas** — Coreano · inglês · japonês · chinês · russo · italiano · francês · espanhol · árabe. Segue o formato regional do Windows.
 
 ## Download / Instalação
@@ -47,7 +47,7 @@ Com o instalador, o KTimer abre assim que a instalação termina e é adicionado
 
 1. Abra o KTimer. A janela aparece no centro da tela com o relógio pronto em **00 : 05 : 00** (5 minutos).
 2. Ajuste o tempo com os botões. Por exemplo: `30` → 30 minutos; `30` e depois `+5` seis vezes → 1 hora.
-3. Veja o ícone de energia para saber o que vai acontecer. O **símbolo de energia** significa desligar; clique uma vez para trocar para a **lua** e suspender.
+3. Escolha o que fazer nos dois segmentos à frente de **Run**: o **símbolo de energia** desliga e a **lua** coloca o PC para dormir. O segmento escolhido acende na cor de destaque.
 4. Clique em **Run**. O relógio diminui segundo a segundo, e os pontos entre os dígitos piscam para mostrar que está contando.
 5. Ao chegar a zero, o botão muda para **Shutting down…** (ou **Hibernating…** / **Sleeping…**) e o PC desliga ou dorme. O KTimer fecha junto.
 
@@ -58,10 +58,10 @@ Com o instalador, o KTimer abre assim que a instalação termina e é adicionado
 | Relógio de cartões | Tempo restante (horas : minutos : segundos). Os pontos piscam durante a contagem |
 | `−5` `−1` `+1` `+5` | Subtraem ou somam esses minutos |
 | `5` `10` `30` | Definem o tempo diretamente nesses minutos |
-| Ícone de energia | Cada clique alterna **Shut down** (símbolo de energia) ↔ **Sleep** (lua). Passe o mouse para ver o nome |
+| Segmentos de energia · lua | Escolha **Shut down** (símbolo de energia) ou **Sleep** (lua). O escolhido acende na cor de destaque; passe o mouse para ver o nome |
 | **Run** / **Stop** | Iniciar / parar a contagem regressiva |
 
-- Durante a contagem, os botões de tempo e o ícone de energia somem e só resta **Stop**, então o tempo não muda por acidente.
+- Durante a contagem, os botões de tempo e os segmentos de energia somem e só resta **Stop**, então o tempo não muda por acidente.
 - O intervalo é de **1 minuto a 7 horas**. Ao tentar ir além, ele para no limite.
 
 ### O que fazer quando…
@@ -81,10 +81,10 @@ Quando o KTimer desliga o PC, ele salva a tela do **monitor onde estava o mouse*
 Quando chega a hora, outros programas não conseguem segurar o desligamento — o PC desliga com certeza. Ele nunca fica a noite toda parado num aviso de "Salvar alterações?", mas **o que não foi salvo não é mantido**, então salve antes de clicar em Run.
 
 **Colocar o PC para dormir em vez de desligar**
-Antes de clicar em Run, clique no ícone de energia para trocá-lo para a **lua**. Passe o mouse sobre o ícone para ver o que este PC vai realmente fazer.
-- **Hibernation** — Salva as janelas abertas e o trabalho e depois desliga. Ao ligar de novo, tudo volta como estava.
+Antes de clicar em Run, escolha o segmento da **lua**. Passe o mouse sobre ele para ver o que este PC vai realmente fazer.
+- **Hibernate** — Salva as janelas abertas e o trabalho e depois desliga. Ao ligar de novo, tudo volta como estava.
 - **Sleep** — Aguarda consumindo pouquíssima energia. Acorda rapidamente.
-PCs que suportam hibernação hibernam; os demais entram em suspensão. O KTimer confere de novo logo antes de agir, então, se você mudar as configurações de energia durante a espera, ele as segue.
+PCs que suportam hibernação hibernam; os demais entram em suspensão.
 
 **Cancelar ou mudar o agendamento**
 Clique em **Stop** para pausar a contagem e trazer de volta os botões de tempo. Ajuste o tempo e clique em **Run** para contar de novo a partir desse tempo. Para cancelar de vez, basta fechar a janela — ao fechá-la, o agendamento é cancelado.
@@ -115,7 +115,7 @@ Não há janela de configurações e nada é salvo. Cada inicialização começa
 
 - Windows 10 · Windows 11 (64 bits)
 - Não requer permissão de administrador nem runtime adicional para executar o programa.
-- A visualização da última tela abre no navegador padrão. A conexão com a Internet é usada apenas para essa visualização e para avisos de nova versão.
+- A visualização da última tela abre no navegador padrão.
 
 ## Atualizações
 
